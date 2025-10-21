@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "597120132573",
+    "project_id": "task-app-2668a",
+    "storage_bucket": "task-app-2668a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597120132573:android:96829a325e1797575c8234",
+        "android_client_info": {
+          "package_name": "com.example.finflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXgVX0hEI8irwNtavwbIYO71xAHkBAdfA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597120132573:android:d66751fca71a80575c8234",
+        "android_client_info": {
+          "package_name": "com.example.firebase_testing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXgVX0hEI8irwNtavwbIYO71xAHkBAdfA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

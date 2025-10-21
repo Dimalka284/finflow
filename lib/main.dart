@@ -1,6 +1,9 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
   runApp(MyApp());
 }
 
@@ -15,7 +18,10 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(fontFamily: "Inter"),
       home: Scaffold(
         body: Center(
-          child: Text("Hello Flutter", style: TextStyle(fontSize: 20)),
+          child: Text(
+            "Hello Flutter this is connected to wirebase ",
+            style: TextStyle(fontSize: 20),
+          ),
         ),
       ),
     );
