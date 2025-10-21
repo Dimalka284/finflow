@@ -1,3 +1,4 @@
+import 'package:finflow/home_page.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
@@ -15,15 +16,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: "FinFlow",
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(fontFamily: "Inter"),
-      home: Scaffold(
-        body: Center(
-          child: Text(
-            "Hello Flutter this is connected to wirebase ",
-            style: TextStyle(fontSize: 20),
-          ),
-        ),
-      ),
+      theme: ThemeData.dark(),
+      home: HomePage(),
     );
   }
 }
