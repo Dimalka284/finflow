@@ -97,7 +97,7 @@ class _HomePageState extends State<HomePage> {
                     ),
                     trailing: IconButton(
                       onPressed: () {},
-                      icon:const Icon(Icons.delete, color: Colors.red),
+                      icon: const Icon(Icons.delete, color: Colors.red),
                     ),
                   ),
                 );
